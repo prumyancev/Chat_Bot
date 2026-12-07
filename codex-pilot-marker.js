@@ -1,0 +1,1 @@
+// Disposable non-documentation fixture.
